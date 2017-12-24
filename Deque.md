@@ -1,5 +1,5 @@
 ## 両端キュー（スタックとキューの両方の機能を備えてる）
-`https://docs.oracle.com/javase/jp/8/docs/api/java/util/Deque.html`
+[Javaリファレンス](https://docs.oracle.com/javase/jp/8/docs/api/java/util/Deque.html)
 
 <table>
   <tr>
